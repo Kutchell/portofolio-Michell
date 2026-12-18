@@ -674,18 +674,6 @@ main,
     border-left: 1px solid var(--border);
 }
 
-.halaman5-timeline::before {
-    content: "";
-    position: absolute;
-    width: 9px;
-    height: 9px;
-    background: var(--accent);
-    border: 3px solid var(--background);
-    border-radius: 50%;
-    left: -7px;
-    top: 25px;
-}
-
 .halaman5-timeline-box {
     background: var(--white);
     border: 1px solid var(--border);
